@@ -2,7 +2,7 @@
 
 ```
 mkdir -p ~/livox_ws/src && cd ~/livox_ws/src
-git glone https://github.com/LuminovaBeta/livox_fastlio_ros1.git .
+git clone https://github.com/LuminovaBeta/livox_fastlio_ros1.git .
 ```
 
 # Build the Livox ROS Driver 2
